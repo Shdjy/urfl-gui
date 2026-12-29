@@ -1,0 +1,26 @@
+# Private account data, provider lists, logs and proxy configurations
+creds*.json
+candidates*.json
+screen-results*.json
+*.jsonl
+*.log
+*.yaml
+*.yml
+out/
+*授权码*.txt
+.env
+.env.*
+*.bak
+
+# Python, editors and PyInstaller
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+build/
+dist/
+_internal/
+*.exe
+*.zip
